@@ -1,0 +1,55 @@
+Keybinds.ToggleFold.DisplayName: Fold / unfold effects
+
+UI: {
+	TitlePotions: Potion effects: {0}
+	TitleEffects: Effects: {0}
+	Debuffs: Debuffs: {0}
+	Fold: Click to fold
+	Unfold: Click to unfold
+	EndsFirst: Ends first: {0}, {1}
+}
+
+Configs: {
+	TidyBuffsConfig: {
+		DisplayName: Tidy Buffs
+
+		Fold: {
+			Label: What to fold
+			Tooltip:
+				'''
+				Potions: potions, food and flasks.
+				All helpful: also campfires, sunflowers, statues, stations, pets and minions. Debuffs stay visible.
+				Absolutely everything: every single effect, debuffs too. The icon turns red while a debuff is inside.
+				'''
+		}
+
+		WhiteSpelunker: {
+			Label: White Spelunker light
+			Tooltip: The Spelunker Potion lights ore and treasure with white light, so they keep their real colours. Off: the usual yellow.
+		}
+
+		SpelunkerBrightness: {
+			Label: Brightness of the white light, %
+			Tooltip: How bright ore and treasure are in complete darkness.
+		}
+	}
+
+	FoldMode: {
+		Potions: {
+			Label: Potions
+			Tooltip: ""
+		}
+
+		AllHelpful: {
+			Label: All helpful
+			Tooltip: ""
+		}
+
+		Everything: {
+			Label: Absolutely everything
+			Tooltip: ""
+		}
+
+		Tooltip: ""
+	}
+}

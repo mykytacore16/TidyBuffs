@@ -1,0 +1,13 @@
+Folds all potion effects into one icon. Click it (or use a hotkey from the controls menu) to fold and unfold.
+In the mod settings you can also fold campfires, sunflowers, statues, pets, or absolutely every effect. The choice is remembered for every character.
+
+The Spelunker Potion lights ore and treasure with plain white light, so they keep their real colours instead of turning yellow.
+
+Client side: friends and servers do not need this mod.
+
+Сворачивает все эффекты зелий в одну иконку. Щёлкни по ней (или назначь клавишу в настройках управления), чтобы свернуть и развернуть.
+В настройках мода можно сворачивать ещё костры, подсолнухи, статуи, питомцев или абсолютно все эффекты. Выбор запоминается для каждого персонажа.
+
+Зелье спелеолога подсвечивает руду и сокровища обычным белым светом: они сохраняют свой настоящий цвет, а не желтеют.
+
+Мод работает только у тебя: друзьям и серверу он не нужен.
