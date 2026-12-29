@@ -2,4 +2,4 @@ displayName = Tidy Buffs
 author = personal
 version = 1.1
 side = Client
-buildIgnore = *.csproj, *.user, *.md, obj\*, bin\*, docs\*, .vs\*, .git\*
+buildIgnore = *.csproj, *.user, *.md, obj\*, bin\*, docs\*, ready\*, *.bat, .vs\*, .git\*
